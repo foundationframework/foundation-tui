@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-tui",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation terminal renderer — screen buffer, unicode-correct text, key decoding, bounded streaming and terminal primitives (workstream E)",
   "license": "Apache-2.0",
   "type": "module",
@@ -63,9 +63,9 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-design": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1"
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-design": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2"
   },
   "devDependencies": {
     "typescript": "5.7.2"
