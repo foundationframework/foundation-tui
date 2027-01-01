@@ -59,7 +59,7 @@
     "stage": "E"
   },
   "scripts": {
-    "build": "node ../../tooling/workspace/build-package.mjs",
+    "build": "node scripts/build-package.mjs",
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
