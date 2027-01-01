@@ -1,0 +1,80 @@
+{
+  "name": "@ottili/foundation-tui",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation terminal renderer — screen buffer, unicode-correct text, key decoding, bounded streaming and terminal primitives (workstream E)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./text": {
+      "types": "./dist/text.d.ts",
+      "import": "./dist/text.js"
+    },
+    "./screen": {
+      "types": "./dist/screen.d.ts",
+      "import": "./dist/screen.js"
+    },
+    "./input": {
+      "types": "./dist/input.d.ts",
+      "import": "./dist/input.js"
+    },
+    "./stream": {
+      "types": "./dist/stream.d.ts",
+      "import": "./dist/stream.js"
+    },
+    "./primitives": {
+      "types": "./dist/primitives.d.ts",
+      "import": "./dist/primitives.js"
+    },
+    "./tokens": {
+      "types": "./dist/tokens.d.ts",
+      "import": "./dist/tokens.js"
+    },
+    "./descriptions": {
+      "types": "./dist/descriptions.d.ts",
+      "import": "./dist/descriptions.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "-",
+      "N",
+      "-",
+      "T"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "N",
+      "T"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "E"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@ottili/foundation-contracts": "3.0.0-alpha.1",
+    "@ottili/foundation-design": "3.0.0-alpha.1",
+    "@ottili/foundation-core": "3.0.0-alpha.1"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-tui.git"
+  }
+}
